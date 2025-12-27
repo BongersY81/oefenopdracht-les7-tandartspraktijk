@@ -1,19 +1,32 @@
-import React from 'react';
-import './App.css';
-import Whitening from './pages/whitening/Whitening.jsx';
-import Home from './pages/home/Home.jsx';
-import Appointments from './pages/appointments/Appointments.jsx';
-import Cavities from './pages/cavities/Cavities.jsx';
-import Navigation from './components/navigation/./Navigation.jsx';
+
+
+
+import Navigation from './components/navigation/Navigation';
+import Home from './pages/home/Home';
+import Whitening from './pages/whitening/Whitening';
+import Appointments from './pages/appointments/Appointments'
+import Cavities from './pages/cavities/Cavities';
+
+import {Routes, Route} from 'react-router-dom';
+
 
 function App() {
+
+
+
+
     return (
         <>
-            <Navigation />
-            <Home />
-            <Whitening />
-            <Appointments />
-            <Cavities />
+            <Navigation/>
+            <Routes>
+                <Route path="/" element={<Home/>}/>
+                <Route path="/gaatjes" element={<Cavities/>}/>
+                <Route path="/afspraken" element={<Appointments/>}/>
+                <Route path="/tanden-bleken" element={<Whitening/>}/>
+
+            </Routes>
+
+
         </>
     );
 }

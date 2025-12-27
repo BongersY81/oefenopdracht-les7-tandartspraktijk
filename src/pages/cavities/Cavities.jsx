@@ -1,7 +1,9 @@
-import React from 'react';
+
 import Header from '../../components/header/Header';
 import gaatjes from '../../assets/dentist.svg';
 import './Cavities.css';
+
+
 
 function Cavities() {
   return (
@@ -28,7 +30,12 @@ function Cavities() {
         Autem cum delectus deserunt exercitationem, fugiat illum iste iusto natus nobis nostrum perferendis provident qui quos recusandae sapiente tempora
         tempore unde, voluptas. Ab, deserunt est fugiat fugit ipsam saepe sint ullam?
       </p>
+
+
     </main>
+
+
+
   );
 }
 

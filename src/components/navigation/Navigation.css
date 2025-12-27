@@ -30,3 +30,11 @@ ul {
     justify-content: space-between;
     align-items: center;
 }
+
+.default-link{
+    text-decoration: none;
+}
+
+.active-link {
+   text-decoration: underline;
+}
